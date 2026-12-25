@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foundry Expert — Industrial Foundry &amp; Workshop Management</title>
+  <meta name="description" content="Offline-first Android ERP for metal foundries and workshops: Bhatti batch costing, POS billing, Party Khata, inventory, and cloud sync." />
+  <style>
+    :root {
+      --bg: #0c0e12;
+      --surface: #151921;
+      --border: #252b37;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #f59e0b;
+      --accent-dark: #d97706;
+      --green: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 28px 20px 60px; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 24px; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 800; font-size: 1.15rem; letter-spacing: 0.3px; }
+    .brand span { color: var(--accent); }
+    nav a {
+      color: var(--muted); text-decoration: none; font-size: 0.9rem; margin-left: 18px;
+    }
+    nav a:hover { color: var(--text); }
+    .hero { text-align: center; padding: 52px 10px 42px; }
+    .badge {
+      display: inline-block; padding: 5px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.14); color: var(--accent);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      font-size: 0.82rem; font-weight: 600; margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(1.9rem, 5vw, 2.8rem); line-height: 1.18; margin-bottom: 14px; }
+    .sub { color: var(--muted); max-width: 620px; margin: 0 auto 28px; font-size: 1.03rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; }
+    .btn-primary {
+      display: inline-block; padding: 14px 28px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: #111; font-weight: 700; text-decoration: none; font-size: 1rem;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.25);
+    }
+    .btn-primary:hover { filter: brightness(1.06); }
+    .btn-secondary {
+      display: inline-block; padding: 13px 20px; border-radius: 12px;
+      background: var(--surface); color: var(--text); border: 1px solid var(--border);
+      text-decoration: none; font-weight: 600; font-size: 0.95rem;
+    }
+    .meta { margin-top: 16px; color: var(--muted); font-size: 0.85rem; }
+    .meta strong { color: var(--green); }
+    h2 { font-size: 1.35rem; margin: 38px 0 16px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px;
+    }
+    .card h3 { font-size: 1.02rem; margin-bottom: 6px; color: var(--accent); }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .steps {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px 22px; margin-top: 12px;
+    }
+    .steps ol { padding-left: 20px; color: var(--muted); }
+    .steps li { margin-bottom: 8px; }
+    .steps strong { color: var(--text); }
+    footer {
+      margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      font-size: 0.86rem; color: var(--muted);
+    }
+    footer a { color: var(--muted); text-decoration: none; margin-right: 16px; }
+    footer a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Foundry<span>Expert</span> ERP</div>
+      <nav>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="delete-account.html">Delete Account</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="badge">Android ERP • Offline-First • Cloud Sync</div>
+      <h1>Built for Metal Foundries &amp; Industrial Workshops</h1>
+      <p class="sub">
+        Manage Bhatti casting batches, weighted average metal costing, fast POS billing,
+        Party Khata, and daily Roznamcha — works 100% offline with optional cloud sync.
+      </p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://github.com/D-a-w-o/foundry-expert/releases/latest/download/Foundry-Expert.apk">
+          Download Android APK (v1.0.0)
+        </a>
+        <a class="btn-secondary" href="https://github.com/D-a-w-o/foundry-expert/releases">
+          All Releases
+        </a>
+      </div>
+      <p class="meta">
+        <strong>Signed Release APK</strong> • Android 8.0+ • Bluetooth Thermal Printer Ready
+      </p>
+    </section>
+
+    <h2>Core Modules</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Bhatti Casting &amp; Costing</h3>
+        <p>Sequential batch tracking, fuel/consumable wastage exclusion, and automatic weighted average Cost/KG.</p>
+      </div>
+      <div class="card">
+        <h3>Fast POS &amp; Thermal Print</h3>
+        <p>Create bills in seconds with lathe/job-work charges, advance adjustments, and Bluetooth receipt printing.</p>
+      </div>
+      <div class="card">
+        <h3>Party Khata &amp; Cash Ledger</h3>
+        <p>Track customer receivables, supplier payables, Cash In/Out entries, and shareable PDF statements.</p>
+      </div>
+      <div class="card">
+        <h3>Executive Reports</h3>
+        <p>Instant daily profit, stock valuation, receivables, payables, and full Roznamcha breakdown.</p>
+      </div>
+      <div class="card">
+        <h3>Owner &amp; Munshi Roles</h3>
+        <p>PIN-protected Owner Mode with auto-lock, restricted Munshi access, and security activity logs.</p>
+      </div>
+      <div class="card">
+        <h3>Offline-First + Cloud Sync</h3>
+        <p>Never stops without internet. Works locally on device and syncs cleanly to the cloud when online.</p>
+      </div>
+    </div>
+
+    <h2>How to Install on Android</h2>
+    <div class="steps">
+      <ol>
+        <li>Tap <strong>Download Android APK</strong> above to save <code>Foundry-Expert.apk</code> on your phone.</li>
+        <li>Open the downloaded file from your Notifications or Downloads folder.</li>
+        <li>If prompted, tap <strong>Settings → Allow from this source</strong> (required once for direct APK installs), then tap <strong>Install</strong>.</li>
+      </ol>
+    </div>
+
+    <footer>
+      <div>© 2026 Foundry Expert . All rights reserved.</div>
+      <div>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="delete-account.html">Account Deletion</a>
+        <a href="mailto:support@dawoodali30092001@gmail.com">Support</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
